@@ -1,0 +1,90 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #25292e;
+    border-bottom: 3px solid blue;
+    padding: 20px;
+}
+
+.header .logo{
+    height: 90px;
+    font-weight: 600;
+    font-size: 43px;
+    box-shadow: 0 0 15px #3438db;
+    color: blue;
+    border: 5px solid blue; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    animation: spinLogo 6s ease-in-out infinite;
+}
+
+@keyframes spinLogo {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(180deg);
+  }
+
+  50% {
+    transform: rotateX(180deg);
+  }
+
+  75% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+.navbar-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navbar-container h1{
+    color: white;
+    font-weight: 700;
+}
+
+.navbar-container p{
+    color: white;
+    font-size: 19px;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar a{
+    padding: 5px 8px;
+    color: white;
+    background-color: #3438db;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: #2980b9;
+}
+
+.header img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #3438db;
+}
